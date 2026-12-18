@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sneha Pant — computer science student portfolio.">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>Sneha Pant — Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="pill brand" href="#home">Sneha Pant</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#home" aria-current="page">Home</a>
+      <a href="#work">Work</a>
+      <a href="#education">Education</a>
+    </nav>
+    <a class="pill talk" href="#hello">Let’s Talk <i class="icon i-arrow" aria-hidden="true"></i></a>
+  </header>
+
+  <aside class="rail" aria-label="Social profiles">
+    <a class="icon-button social" data-contact="linkedin" href="#hello" aria-label="LinkedIn"><i class="icon i-linkedin" aria-hidden="true"></i></a>
+    <a class="icon-button social" data-contact="github" href="#hello" aria-label="GitHub"><i class="icon i-github" aria-hidden="true"></i></a>
+  </aside>
+
+  <main> <!--BIO -->
+    <section class="page home" id="home" aria-labelledby="home-title">
+      <div class="home-grid">
+        <div class="intro">
+          <p class="mono eyebrow">CS STUDENT <span aria-hidden="true">·</span> DELHI UNIVERSITY</p>
+          <h1 id="home-title" tabindex="-1">Sneha<span>.</span></h1>
+          <p class="bio"> <b> I think, therefore I am </b> 
+                            It's a thought I often find myself coming back to,
+                            maybe because I've always been a daydreamer. 
+                            I love imagining things, playing with ideas, and exploring endless possiblities of what could be.
+                            I'm a computer science student at the University of Delhi, 
+                            passinate for programming and bringing new ideas to life,
+                            And this is my little corner of the internet, a collection of my work, eductaion, and skills.</p>
+          <div class="actions"> <!--image section-->
+            <a class="pill filled" href="#work">View work <i class="icon i-arrow-dark" aria-hidden="true"></i></a>
+            <a class="pill" href="./images/cv.pdf" data-contact="cv" download>Download CV <i class="icon i-arrow-light" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="home-media" role="region" aria-label="Photo carousel" data-carousel="home">
+          <div class="photo" id="photo-slides">
+            <div class="photo-slide is-active"><span class="mono image-label"> IMAGE 01 </span></div>
+            <div class="photo-slide" aria-hidden="true"><span class="mono image-label">s IMAGE 02 </span></div>
+            <div class="photo-slide" aria-hidden="true"><span class="mono image-label"> IMAGE 03 </span></div>
+          </div>
+          <div class="photo-controls">
+            <div class="dots" aria-label="Select photo">
+              <button class="dot" type="button" data-slide="0" aria-label="Photo 1" aria-controls="photo-slides" aria-pressed="true"></button>
+              <button class="dot" type="button" data-slide="1" aria-label="Photo 2" aria-controls="photo-slides" aria-pressed="false"></button>
+              <button class="dot" type="button" data-slide="2" aria-label="Photo 3" aria-controls="photo-slides" aria-pressed="false"></button>
+            </div>
+            <button class="pause mono" type="button" data-pause>Pause</button>
+          </div>
+          <p class="sr-only" data-announcement aria-live="polite"></p>
+        </div>
+        <p class="outline-script home-script" aria-hidden="true">Sneha</p>
+      </div>
+    </section>
+
+    <!-- Six work sections (editable on JS)-->
+    <section class="page work" id="work" aria-labelledby="work-title" hidden>
+      <div class="section-heading">
+        <h1 id="work-title" tabindex="-1">Work &amp; internships</h1>
+        <p class="mono">Internships and volunteering.</p>
+      </div>
+      <div class="work-carousel" role="region" aria-label="Work carousel" data-carousel="work">
+        <div class="work-deck" id="work-deck"></div>
+        <div class="work-controls">
+          <div class="dots" aria-label="Select a group of three work entries">
+            <button class="dot" type="button" data-slide="0" aria-label="Work entries 1–3" aria-controls="work-deck" aria-pressed="true"></button>
+            <button class="dot" type="button" data-slide="1" aria-label="Work entries 4–6" aria-controls="work-deck" aria-pressed="false"></button>
+          </div>
+          <p class="mono rotation-note"></p>
+          <button class="pause mono" type="button" data-pause>Pause</button>
+          <div class="arrows">
+            <button class="icon-button" type="button" data-step="-1" aria-label="Previous work entries"><i class="icon i-previous" aria-hidden="true"></i></button>
+            <button class="icon-button accented" type="button" data-step="1" aria-label="Next work entries"><i class="icon i-next" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <p class="sr-only" data-announcement aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Education and skills (editable on JS/script.js). -->
+    <section class="page education" id="education" aria-labelledby="education-title" hidden>
+      <h1 id="education-title" tabindex="-1">Education &amp; skills</h1>
+      <div class="education-grid">
+        <div class="qualifications" id="qualifications" aria-label="University and school"></div>
+        <div class="skills">
+          <article class="panel skill-panel hard">
+            <h2><button class="skill-heading" type="button" data-skill-group="hard" aria-haspopup="dialog">Hard skills</button></h2>
+            <div class="chips" id="hard-skills"></div>
+          </article>
+          <article class="panel skill-panel">
+            <h2><button class="skill-heading" type="button" data-skill-group="soft" aria-haspopup="dialog">Soft skills</button></h2>
+            <div class="chips" id="soft-skills"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact details (editable on JS/script.js)-->
+    <section class="page hello" id="hello" aria-labelledby="hello-title" hidden>
+      <p class="connect" aria-hidden="true">Let’s connect!</p>
+      <h1 class="outline-script hello-script" id="hello-title" tabindex="-1">
+        <span class="sr-only">Say hello!</span>
+        <span class="script-size" aria-hidden="true">Say hello!</span>
+        <span class="script-typed" aria-hidden="true">Say <span id="typed-hello">hello!</span></span>
+      </h1>
+      <div class="actions contact-actions">
+        <a class="pill filled" data-contact="email" href="#hello"><span id="email-label">Snehapant828@gmail.com</span> <i class="icon i-arrow-dark" aria-hidden="true"></i></a>
+        <a class="pill" href="#work">See my work <i class="icon i-arrow-light" aria-hidden="true"></i></a>
+      </div>
+      <dl class="contact-strip">
+        <div><dt class="mono">PHONE</dt><dd><a id="phone-label" data-contact="phone" href="#hello">+91 9958382832</a></dd></div>
+        <div><dt class="mono">LOCATION</dt><dd id="location-label"> New Delhi, India</dd></div>
+        <div><dt class="mono">ELSEWHERE</dt><dd><a data-contact="linkedin" href="#hello">LinkedIn</a> · <a data-contact="github" href="#hello">GitHub</a></dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span id="copyright" class="mono" hidden>© <span id="year"></span> SNEHA</span>
+    <span id="page-counter" class="mono" aria-label="Page 1 of 4">01 / 04</span>
+  </footer>
+
+  <!-- One reusable modal handles Work and Education details and unconfigured links. -->
+  <dialog id="details" aria-labelledby="detail-title">
+    <form method="dialog"><button class="icon-button close" aria-label="Close details" autofocus>×</button></form>
+    <div id="detail-media"></div>
+    <p id="detail-meta" class="mono"></p>
+    <h2 id="detail-title"></h2>
+    <p id="detail-description"></p>
+  </dialog>
+  <noscript><p class="no-script">Enable JavaScript to use the portfolio navigation and carousels.</p></noscript>
+</body>
+</html>
