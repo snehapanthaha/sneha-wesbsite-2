@@ -36,6 +36,7 @@ const contact = {
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+let typingTimer;
 const formatNumber = number => String(number).padStart(2, "0");
 
 function element(tag, className = "", text = "") {
@@ -278,48 +279,44 @@ reducedMotion.addEventListener("change", () => {
 const views = ["home", "work", "education", "hello"];
 const viewTitles = ["Home", "Work & internships", "Education & skills", "Say Hello"];
 let activeView;
-let typingTimer;
 
 function typeHello() {
   const target = $("#typed-hello");
   const greeting = "hello!";
   target.textContent = reducedMotion.matches ? greeting : "";
   if (reducedMotion.matches) return;
+
   let length = 0;
   function typeNext() {
     target.textContent = greeting.slice(0, ++length);
     if (length < greeting.length) typingTimer = setTimeout(typeNext, 125);
   }
+
   typingTimer = setTimeout(typeNext, 210);
 }
 
-function showView(moveFocus = false) {
+function handleNavigation() {
   const requested = location.hash.slice(1);
-  const next = views.includes(requested) ? requested : "home";
-  if (next === activeView) return;
-  if (dialog.open) {
-    dialogTrigger = null;
-    dialog.close();
+  const contactSection = $("#hello");
+
+  // Show Contact only when its link is selected.
+  if (requested === "hello") {
+    contactSection.hidden = false;
+    clearTimeout(typingTimer);
+    typeHello();
+
+    contactSection.scrollIntoView({ behavior: "smooth" });
+    return;
   }
-  activeView = next;
-  clearTimeout(typingTimer);
-  const index = views.indexOf(next);
-  views.forEach(id => { document.getElementById(id).hidden = id !== next; });
-  document.body.dataset.page = next;
-  document.title = `${viewTitles[index]} — Sneha Pant`;
-  $$(".site-nav a, .talk").forEach(link => {
-    if (link.hash === `#${next}`) link.setAttribute("aria-current", "page");
-    else link.removeAttribute("aria-current");
-  });
-  $("#page-counter").textContent = `${formatNumber(index + 1)} / 04`;
-  $("#page-counter").setAttribute("aria-label", `Page ${index + 1} of 4`);
-  $("#copyright").hidden = next !== "hello";
-  if (next === "hello") typeHello();
-  if (moveFocus) $(`#${next} h1`).focus({ preventScroll: true });
-  window.scrollTo(0, 0);
-  carousels.forEach(item => item.resetHover());
-  syncCarousels();
+
+  // Keep Home, Work, and Education visible; hide Contact elsewhere.
+  contactSection.hidden = true;
+
+  const target = document.getElementById(requested || "home");
+  if (target) {
+    target.scrollIntoView({ behavior: "smooth" });
+  }
 }
 
-window.addEventListener("hashchange", () => showView(true));
-showView();
+window.addEventListener("hashchange", handleNavigation);
+handleNavigation();
