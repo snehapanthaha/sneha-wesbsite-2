@@ -6,12 +6,12 @@ const photos = [
 ];
 /* work page photos url */
 const work = [
-  { title: "Data Analyst Intern", date: "JUN – JUL 2026", organisation: "Child Rights and You (CRY)", summary: "blah", details: "", src: "./images/work-1.jpg", alt: "Work entry 1 image" },
-  { title: "Community Engagement Intern", date: "MAR – JUL 2026", organisation: "PRABHAV TRUST", summary: "blahh.", details: "", src: "./images/work-2.jpg", alt: "Work entry 2 image" },
-  { title: "Community service Intern", date: "JUN – NOV 2026", organisation: "BLIND RELIEF ASSOCIATION", summary: "blah", details: "", src: "./images/work-3.jpg", alt: "Work entry 3 image" },
-  { title: "Emerging Leaders Fellowship", date: "JUNE 2026", organisation: "The Ananta Aspen", summary: "blah.", details: "", src: "./images/work-4.jpg", alt: "Work entry 4 image" },
-  { title: "Forage ", date: "JULY 2025", organisation: "Deloitte Australia Technology Job Simulation", summary: "blha blah ", details: "", src: "./images/work-5.jpg", alt: "Work entry 5 image" },
-  { title: "Hackathon Participant", date: "FEBRUARY 2024", organisation: "IIT Delhi ", summary: "blah", details: "", src: "./images/work-6.jpg", alt: "Work entry 6 image" },
+  { title: "Data Analyst Intern", date: "JUN – JUL 2026", organisation: "Child Rights and You (CRY)", summary: "Supported data collection for CRY’s Rapid Heat Assessment study on children. Organised and analysed survey data across demographic and socio-economic indicators using Excel PivotTables and formulas, and prepared tables, charts and content for a baseline report.", details: "", src: "./images/work-1.jpg", alt: "Work entry 1 image" },
+  { title: "Community Engagement Intern", date: "MAR – JUL 2026", organisation: "PRABHAV TRUST", summary: "Engaged with students across government schools and worked on a mental health camp for them. Collaborated with partner NGOs and helped plan and run events, building hands-on skills in community outreach, coordination and event management.", details: "", src: "./images/work-2.jpg", alt: "Work entry 2 image" },
+  { title: "Community service Intern", date: "JUN – NOV 2026", organisation: "BLIND RELIEF ASSOCIATION", summary: "Completed 50 hours of service at an organisation that educates and empowers people with visual impairment. Catalogued and arranged products for its website, managed data in Excel, designed presentations in Canva and photographed an event with a professional camera.", details: "", src: "./images/work-3.jpg", alt: "Work entry 3 image" },
+  { title: "Emerging Leaders Fellowship", date: "JUNE 2026", organisation: "The Ananta Aspen", summary: "Joined a week-long residential fellowship in Coimbatore focused on values-based leadership. Discussed politics, philosophy, history and civics through thinkers such as Gandhi, Aristotle and Machiavelli, sharing my views and connecting with young leaders and professionals.", details: "", src: "./images/work-4.jpg", alt: "Work entry 4 image" },
+  { title: "Forage ", date: "JULY 2025", organisation: "Deloitte Australia Technology Job Simulation", summary: "Completed a self-paced virtual simulation of technology consulting work, involving development and coding tasks. Wrote a proposal for a dashboard solution, gaining exposure to how client requirements shape a software project. ", details: "", src: "./images/work-5.jpg", alt: "Work entry 5 image" },
+  { title: "Hackathon Participant", date: "FEBRUARY 2024", organisation: "IIT Delhi ", summary: "Built an e-commerce website for eco-friendly, biodegradable products using Python in VS Code. Turned a sustainability idea into a working web project that makes greener everyday choices easier to find and buy.", details: "", src: "./images/work-6.jpg", alt: "Work entry 6 image" },
 ];
 
 const education = [
@@ -28,7 +28,7 @@ const contact = {
   phone: "+91 9958382832",       
   location: "New Delhi, India",
   linkedin: "https://www.linkedin.com/in/pant-sneha826/",   
-  github: "https://github.com/snehapanthaha",     
+  github: "https://github.com/snehapantgit",     
   cv: "./images/cv.pdf",           
 };
 
